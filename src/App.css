@@ -1,0 +1,15 @@
+.btn-outline-success{
+    background-color: red !important;
+    border: red !important;
+    color: white !important;
+}
+.btn-outline-success:hover{
+    background-color: rgb(223, 146, 146) !important;
+    
+}
+.content{
+    display: flex;
+    margin-top: 150px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
