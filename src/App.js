@@ -113,12 +113,13 @@ const [movies, setmovies] = useState([
       rating: 5,
     },
 ])
-
+const [text, settext] = useState("");
+const [rate, setrate] = useState("")
   return (
     <div className="App">
-      <Navbarr/>
+      <Navbarr settext={settext} setrate={setrate}/>
       
-      <MovieList movies={movies}/>
+      <MovieList movies={movies} setmovies={setmovies} text={text} rate={rate}/>
     </div>
   );
 }

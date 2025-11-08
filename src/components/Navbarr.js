@@ -7,7 +7,7 @@ import Navbar from 'react-bootstrap/Navbar';
 import NavDropdown from 'react-bootstrap/NavDropdown';
 import ReactStars from 'react-stars';
 
-function Navbarr() {
+function Navbarr({settext, setrate}) {
   return (
     <div>
       <Navbar bg="dark" data-bs-theme="dark">
@@ -31,6 +31,7 @@ function Navbarr() {
 
   size={24}
   color2={'#da0a0aff'}
+  onChange={(newRating)=>setrate(newRating)}
    />
           <Form className="d-flex">
             <Form.Control
@@ -38,6 +39,7 @@ function Navbarr() {
               placeholder="Search"
               className="me-2"
               aria-label="Search"
+              onChange={(e)=>settext(e.target.value)}
             />
             <Button variant="outline-success">Search</Button>
           </Form>
